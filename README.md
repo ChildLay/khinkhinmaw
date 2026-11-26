@@ -1,3 +1,7 @@
-# Professional Portfolio
+# Khin Khin Maw — Professional Portfolio
 
-Static website for https://childlay.github.io/ . Publish main branch, root folder.
+Professional software engineering portfolio.
+
+Website: https://childlay.github.io/khinkhinmaw/
+
+Deploy from the main branch, root folder, in GitHub Pages.
