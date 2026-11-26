@@ -1,9 +1,5 @@
 # Khin Khin Maw — Professional Portfolio
 
-Professional software engineering portfolio.
-
 Website: https://childlay.github.io/khinkhinmaw/
 
-Deploy from the main branch, root folder, in GitHub Pages.
-
-Career timeline update: upload all HTML pages and style-v3.css together.
+Upload all files to the repository root. The homepage includes three illustrative animated engineering diagrams with pause controls. The shared stylesheet is style-v5.css. On small screens, diagrams can be scrolled horizontally.
